@@ -1,0 +1,9 @@
+customer_id,customer_name,email,city,region
+1,Aarav Sharma,aarav@example.com,Delhi,North
+2,Diya Verma,diya@example.com,Mumbai,West
+3,Arjun Patel,arjun@example.com,Ahmedabad,West
+4,Ananya Singh,ananya@example.com,Patna,East
+5,Vivaan Kumar,vivaan@example.com,Bengaluru,South
+6,Isha Gupta,isha@example.com,Jaipur,North
+7,Kabir Das,kabir@example.com,Kolkata,East
+8,Meera Nair,meera@example.com,Kochi,South
